@@ -19,6 +19,7 @@ windows = { version = "0.58", features = [
     "Win32_System_SystemInformation",
     "Win32_Storage_FileSystem",
     "Win32_Graphics_Dxgi",
+    "Wdk_System_Threading",
 ]}
 chrono = { version = "0.4", features = ["serde"] }
 parking_lot = "0.12"
